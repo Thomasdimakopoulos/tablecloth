@@ -11,8 +11,8 @@
     "trailingComma": "all"
   },
   "scripts": {
-    "start": "gatsby develop",
-    "build": "gatsby build --prefix-paths"
+    "start": "node init && gatsby develop",
+    "build": "node init && gatsby build --prefix-paths"
   },
   "devDependencies": {
     "browserify": "^16.5.1",

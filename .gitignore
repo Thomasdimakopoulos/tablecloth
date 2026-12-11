@@ -2,7 +2,6 @@
 .DS_Store
 .idea
 .merlin
-.vscode
 _build
 **/*.bs.js
 /lib
@@ -29,3 +28,4 @@ fsharp/src/obj
 fsharp/src/bin
 .paket/
 paket-files/
+config.bat
